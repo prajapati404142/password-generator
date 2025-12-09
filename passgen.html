@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="passgen.css">
+</head>
+<body>
+    <div class="container">
+        <div id="dis"></div>
+        <div class="passtype">
+            <div class="passlen flexdiv">
+                <p>Password length</p>
+                <input type="number" name="lennum" id="lennum" minlength="8" maxlength="12">
+            </div>
+            <div class="conuper flexdiv">
+                <p>Contains UpperCase</p>
+                <input type="checkbox" name="toupper" id="toupper">
+            </div>
+            <div class="conlower flexdiv">
+                <p>Contains LowerCase</p>
+                <input type="checkbox" name="tolower" id="tolower">
+            </div>
+            <div class="connum flexdiv">
+                <p>Contains Number</p>
+                <input type="checkbox" name="tonum" id="tonum">
+            </div>
+            <div class="consym flexdiv">
+                <p>Contains Symbols</p>
+                <input type="checkbox" name="tosym" id="tosym">
+            </div>
+        </div>
+        <button type="button" onclick="generatePassword()">Generate</button>
+    </div>
+</body>
+<script src="passgen.js"></script>
+</html>
